@@ -113,6 +113,9 @@ of the IGM itself in an independent manner.
 
 ## Pulsar Timing Arrays and Gravitational Waves (Past work)
 
+Quite like how electromagnetic radiation accross its spectrum is used to understand underlying physical processes of their sources,
+gravitation radiation from astrophysical systems can be used in a similar manner. Most famously, the high frequency end of the gravitational wave spectrum
+is detected by the LIGO-VIRGO-KAGRA collaboration which 
 
 
 
