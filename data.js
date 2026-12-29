@@ -41,13 +41,15 @@ const SITE = {
 
         // bio
         bio: `
-I am a PhD scholar at the **Paris Observatory**. (Actively looking for post doc opportunities!) My current work focuses on the
+I recently finished my PhD at the **Paris Observatory**. (Actively looking for post doc opportunities!) My current work focuses on the
 dynamics of **Dwarf Irregular galaxies** using state-of-the-art 21 cm Radio observations
 and N-body hydrodynamical simulations. I study internal gas structures inside isolated
 irregulars and how they interact with the intergalactic medium (IGM) they are embedded in. 
+My thesis focuses on a novel mechanism where gas rich disks can be off centered in isolated halos by
+ram pressure interactions with very sparse ionised media leading to quasi-equilibrium dynamics. 
 
 In the past I have contributed to observational and theoretical studies in the field of detecting
-low frequency gravitational waves using pulsar timing. Our work included studies which showed the
+low frequency gravitational waves using pulsar timing with the Indian Pulsar Timing Array collboration. Our work included studies which showed the
 first evidence towards the detection of a gravitational wave background. 
 
 Whenever I get the time, I also work on developing pedagogocal tools and physics experiments which make teaching the subject more fun.
