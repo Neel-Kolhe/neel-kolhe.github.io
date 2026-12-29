@@ -18,7 +18,7 @@ const SITE = {
   // ── SOCIAL LINKS (shown on Contact) ───────────────────────
   socialLinks: [
     { label: "Twitter",   url: "https://twitter.com/neel_kolhe" },
-    { label: "Instagram", url: "https://www.instagram.com/neel_observes/" },
+    { label: "Instagram", url: "https://www.instagram.com/neel.observes/" },
     //{ label: "GitHub",    url: "https://github.com/yourusername" },
     //{ label: "LinkedIn",  url: "https://linkedin.com/in/yourprofile" },
   ],
