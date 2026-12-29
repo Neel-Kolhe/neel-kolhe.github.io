@@ -45,7 +45,7 @@ I recently finished my PhD at the **Paris Observatory**. (Actively looking for p
 dynamics of **Dwarf Irregular galaxies** using state-of-the-art 21 cm Radio observations
 and N-body hydrodynamical simulations. I study internal gas structures inside isolated
 irregulars and how they interact with the intergalactic medium (IGM) they are embedded in. 
-My thesis focuses on a novel mechanism where gas rich disks can be off centered in isolated halos by
+My thesis focuses on a novel mechanism where gas rich disks can be off centered in isolated dark matter halos by
 ram pressure interactions with very sparse ionised media leading to quasi-equilibrium dynamics. 
 
 In the past I have contributed to observational and theoretical studies in the field of detecting
