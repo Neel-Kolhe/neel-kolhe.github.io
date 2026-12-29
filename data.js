@@ -58,7 +58,9 @@ I deeply believe in taking scientists' responsibility of taking science as is ou
 in the communities we serve and who fund us, not just for the sake of communication but as a means of social transformation and active dialogue
 between socieites and science, as science itself is a deeply human and social endeavour.    
 
-
+Playing around and interacting with objects, data, and concepts accross fields brings me great joy, and I enjoy taking thing apart and working on playful
+systems to get to know people to learn with and from them; if you think you'd want to work on a scientific or creative project; big or small, seemingly insignicant or mission critical,
+get in touch! 
 
 ---
 
@@ -113,7 +115,8 @@ of the IGM itself in an independent manner.
 
 
 
-## Other Science! (Past work)
+
+## Other Science!
 #### "Cantennae" and 
 #### VSRP
 `,
