@@ -141,7 +141,7 @@ of the IGM itself in an independent manner.
         selected: [
           {
             title:   "WLM: Dynamics of an isolated dwarf irregular galaxy under ram pressure in the Local Group",
-            authors: "Neel Kolhe, Francois Hammer, Yanbin Yang, Brenda Namumba, Laurent Chemin, Philippe Amram, Roger Ianjamasimanana, Claude Carignan",
+            authors: "Kolhe, N., Hammer, F.,  Yang, Y., Namumba B, Laurent Chemin, Philippe Amram, Roger Ianjamasimanana, Claude Carignan",
             venue:   "Astronomy & Astrophysics, 707, A309 (2026)",
             url:     "https://doi.org/10.1051/0004-6361/202557380",
           },
