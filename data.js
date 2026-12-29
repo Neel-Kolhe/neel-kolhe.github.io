@@ -59,7 +59,7 @@ in the communities we serve and who fund us, not just for the sake of communicat
 between socieites and science, as science itself is a deeply human and social endeavour.    
 
 Playing around and interacting with objects, data, and concepts accross fields brings me great joy, and I enjoy taking thing apart and working on playful
-systems to get to know people to learn with and from them; if you think you'd want to work on a scientific or creative project; big or small, seemingly insignicant or mission critical,
+systems to get to know people to learn with and from them. If you think you'd want to work on a scientific, writing or art project together; big or small, seemingly insignicant or mission critical,
 get in touch! 
 
 ---
